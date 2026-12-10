@@ -107,7 +107,27 @@
         .divider-right { border-right: 1px solid #E0E0E0; }
         .input-line { border: none; border-bottom: 1px solid #000; border-radius: 0; background: transparent; padding-left: 0; padding-right: 0; box-shadow: none !important; }
         .input-line:focus { border-bottom-width: 2px; outline: none; ring: 0; }
-    </style>
+    
+/* FULL-WIDTH YELLOW + BLUE EDITORIAL BACKDROP — NOT A GRADIENT CARD */
+main {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+  padding: clamp(44px, 6vw, 88px) clamp(20px, 6vw, 88px) !important;
+  background:
+    radial-gradient(ellipse at 8% 8%, rgba(255, 224, 132, .36), transparent 42%),
+    radial-gradient(ellipse at 92% 18%, rgba(151, 190, 255, .30), transparent 46%),
+    linear-gradient(118deg, #fff9e8 0%, #f5f7fb 48%, #eaf2ff 100%) !important;
+}
+main > section, main > .divider-bottom {
+  width: 100%;
+  max-width: 1280px;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+</style>
 <style>
 
 /* EPL HEADER — match the Research page exactly */
